@@ -77,7 +77,7 @@ export function getClientIp(request: Request): string {
 }
 
 export function getAdminPasscode(): string {
-  return process.env.ADMIN_PASSCODE?.trim() || 'Ri8428198693';
+  return getEnv('ADMIN_PASSCODE');
 }
 
 function getSessionSecret(): string {
